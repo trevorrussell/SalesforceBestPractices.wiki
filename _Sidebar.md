@@ -1,1 +1,2 @@
-[[Naming Conventions]]
+[[HOME]]
+* [[Naming Conventions]]
