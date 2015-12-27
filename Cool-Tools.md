@@ -3,3 +3,12 @@ https://appexchange.salesforce.com/listingDetail?listingId=a0N30000008XYMlEAO
 
 Etherios Easy Describe - Free MetaData Viewer/Extractor
 https://appexchange.salesforce.com/listingDetail?listingId=a0N300000018leZEAQ
+
+Knowledge Tree for Roles (Role Tree)
+https://appexchange.salesforce.com/listingDetail?listingId=a0N300000057lEFEAY
+
+Draggin' Role - A drag and drop Role Hierarchy utility
+https://appexchange.salesforce.com/listingDetail?listingId=a0N300000016a6rEAA
+
+Declarative Lookup Rollup Summaries - Andrew Fawcett
+https://github.com/afawcett/declarative-lookup-rollup-summaries
