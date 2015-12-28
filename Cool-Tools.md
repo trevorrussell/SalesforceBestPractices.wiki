@@ -12,3 +12,6 @@ https://appexchange.salesforce.com/listingDetail?listingId=a0N300000016a6rEAA
 
 Declarative Lookup Rollup Summaries - Andrew Fawcett  
 https://github.com/afawcett/declarative-lookup-rollup-summaries
+
+Field Trip - Analyze current fields and usage  
+https://appexchange.salesforce.com/listingDetail?listingId=a0N30000003HSXEEA4
