@@ -15,3 +15,6 @@ https://github.com/afawcett/declarative-lookup-rollup-summaries
 
 Field Trip - Analyze current fields and usage  
 https://appexchange.salesforce.com/listingDetail?listingId=a0N30000003HSXEEA4
+
+Batch Entry  
+https://github.com/SalesforceFoundation/Batch-Entry-for-Salesforce.com
