@@ -24,3 +24,6 @@ https://github.com/kevinohara80/Force.com-Helper-Classes
 
 Force Grid - Visualforce Grid framework  
 http://mailtoharshit.github.io/ForceGrid/
+
+Snippets to use in conjunction with MavenMate/Sublime  
+https://github.com/dirajkumar/sublime-apex-snippets
