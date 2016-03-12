@@ -27,3 +27,7 @@ http://mailtoharshit.github.io/ForceGrid/
 
 Snippets to use in conjunction with MavenMate/Sublime  
 https://github.com/dirajkumar/sublime-apex-snippets
+
+Creating Apex JSON Parsers and Objects  
+http://json2apex.herokuapp.com/
+
