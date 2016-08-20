@@ -31,9 +31,9 @@ https://github.com/dirajkumar/sublime-apex-snippets
 Creating Apex JSON Parsers and Objects  
 http://json2apex.herokuapp.com/
 
-Plugin to look at health of code ApexPMD
+Plugin to look at health of code ApexPMD  
 http://codescan.villagechief.com/eclipse/
 
-New IDE to test out Welkin Suite
+New IDE to test out Welkin Suite  
 https://welkinsuite.com/
 
