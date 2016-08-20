@@ -37,3 +37,6 @@ http://codescan.villagechief.com/eclipse/
 New IDE to test out Welkin Suite  
 https://welkinsuite.com/
 
+JavaDocs plugin for Apex  
+http://www.aslambari.com/apexdocplugin.html
+
