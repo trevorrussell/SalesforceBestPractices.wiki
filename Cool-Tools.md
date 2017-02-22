@@ -40,3 +40,5 @@ https://welkinsuite.com/
 JavaDocs plugin for Apex  
 http://www.aslambari.com/apexdocplugin.html
 
+TestFactory
+https://github.com/dhoechst/Salesforce-Test-Factory
